@@ -1,0 +1,1 @@
+Open in Android Studio and use Gradle > Tasks > build setup > wrapper, or run 'gradle wrapper' where Gradle is installed. Commit gradlew, gradlew.bat and gradle/wrapper files before using the included GitHub Actions workflow.
